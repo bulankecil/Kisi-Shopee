@@ -1,0 +1,6 @@
+{
+  "name": "Kisi Shopee",
+  "description": "Aplikasi Android native tabel daftar pertanyaan dan jawaban kisi-kisi kuis Shopee dengan pencarian cepat via keyboard dan suara Bahasa Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

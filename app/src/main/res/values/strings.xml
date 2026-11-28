@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Kisi Shopee</string>
+    <string name="subtitle_header">Rangkuman &amp; Pencarian Cepat Kuis</string>
+    <string name="search_placeholder">Cari pertanyaan atau jawaban (cth: mamalia)...</string>
+    <string name="clear_search_desc">Hapus pencarian</string>
+    <string name="voice_search_desc">Cari dengan suara</string>
+    <string name="voice_stop_desc">Hentikan suara</string>
+    <string name="voice_listening_title">Mendengarkan suara (Bahasa Indonesia)…</string>
+    <string name="voice_listening_hint">Ucapkan kata kunci, misalnya \"mamalia\"</string>
+    <string name="col_question">Pertanyaan</string>
+    <string name="col_answer">Jawaban</string>
+    <string name="copy_answer_desc">Salin jawaban</string>
+    <string name="edit_item_desc">Edit data</string>
+    <string name="add_item_desc">Tambah pertanyaan dan jawaban</string>
+    <string name="category_all">Semua</string>
+    <string name="empty_title">Data tidak ditemukan</string>
+    <string name="empty_subtitle">Tidak ada catatan yang cocok dengan pencarian Anda.</string>
+    <string name="action_reset_filter">Reset Pencarian</string>
+    <string name="action_add_from_empty">Tambah Entri Baru</string>
+</resources>
