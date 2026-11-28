@@ -522,10 +522,11 @@ private fun SearchAndVoiceBar(
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onPrimaryContainer,
               )
+              val partialText = listeningState?.partialText
               Text(
                 text =
-                  if (!listeningState?.partialText.isNullOrBlank()) {
-                    "\"${listeningState?.partialText}\""
+                  if (!partialText.isNullOrBlank()) {
+                    "\"$partialText\""
                   } else {
                     stringResource(R.string.voice_listening_hint)
                   },
